@@ -56,7 +56,7 @@ body {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  animation: shimmer 3s linear infinite;
+  animation: shimmer 4s linear infinite;
 }
 
 .title-sub {
@@ -78,7 +78,7 @@ body {
   transition: box-shadow 0.4s;
   overflow: hidden;
   z-index: 10;
-  animation: ripple 2s ease-in-out infinite;
+  animation: ripple 4s ease-in-out infinite;
 }
 
 .card.opened {
